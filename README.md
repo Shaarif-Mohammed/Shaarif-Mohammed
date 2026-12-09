@@ -118,9 +118,9 @@ The Sample Superstore dataset shows a retailer with ~$2.33M in sales and ~$292K 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/activity-light.svg">
-  <img src="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/activity-light.svg" width="100%" alt="My GitHub contributions since June 2026, by day, redrawn daily">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/activity-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/activity-light.svg?v=2">
+  <img src="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/activity-light.svg?v=2" width="100%" alt="My GitHub contributions since June 2026, by day, redrawn daily">
 </picture>
 
 <br><br>
@@ -132,9 +132,9 @@ The Sample Superstore dataset shows a retailer with ~$2.33M in sales and ~$292K 
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/repo-files-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/repo-files-light.svg">
-  <img src="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/repo-files-light.svg" width="100%" alt="Files across my public repositories: SQL scripts, Python files, notebooks, dashboards, app files, test files, config files and docs, counted daily">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/repo-files-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/repo-files-light.svg?v=2">
+  <img src="https://raw.githubusercontent.com/Shaarif-Mohammed/Shaarif-Mohammed/output/repo-files-light.svg?v=2" width="100%" alt="Files across my public repositories: SQL scripts, Python files, notebooks, dashboards, app files, test files, config files and docs, counted daily">
 </picture>
 
 <br>
