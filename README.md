@@ -173,7 +173,7 @@ The Sample Superstore dataset shows a retailer with ~$2.33M in sales and ~$292K 
   <img src="assets/h-experience-light.svg" width="100%" alt="Beyond these repositories">
 </picture>
 
-From March 2025 to October 2026 I was a Data Analyst at Crescent IT Solutions, working on an Azure procurement-analytics platform for a US retail client. I wrote the SQL on Azure PostgreSQL, helped shape the fact and dimension models, defined the KPI views, and built Power BI dashboards alongside the BI developers. The client owns that code and data, so none of it lives here.
+From March 2025 to October 2026 I was a Data Analyst at Crescent IT Solutions, working on an Azure procurement-analytics platform for a US retail client. I wrote the SQL on Snowflake, helped shape the fact and dimension models, defined the KPI views, and built Power BI dashboards alongside the BI developers. The client owns that code and data, so none of it lives here.
 <!-- Once the portfolio is live, append: "The anonymised case study is on my [portfolio](https://shaarif-mohammed.github.io)." -->
 
 <br>
