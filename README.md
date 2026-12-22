@@ -7,10 +7,10 @@
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mail-dark.svg"><img src="assets/mail-light.svg" height="16" alt="Email"></picture>
 <a href="mailto:mo.shaarif01@gmail.com">mo.shaarif01@gmail.com</a>
-<!-- Uncomment once live:
-&nbsp;·&nbsp; <a href="https://www.linkedin.com/in/mohammed-shaarif">LinkedIn</a>
-&nbsp;·&nbsp; <a href="https://shaarif-mohammed.github.io">Portfolio</a>
--->
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" height="16" alt=""></picture> <a href="https://www.linkedin.com/in/mohammed-shaarif">LinkedIn</a> &nbsp;·&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-web-dark.svg"><img src="assets/icon-web-light.svg" height="16" alt=""></picture> <a href="https://shaarif-mohammed.github.io">Portfolio</a> &nbsp;·&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-credly-dark.svg"><img src="assets/icon-credly-light.svg" height="16" alt=""></picture> <a href="https://www.credly.com/users/shaarif-mohammed">Credly</a>
 </p>
 
 <br>
@@ -173,8 +173,7 @@ The Sample Superstore dataset shows a retailer with ~$2.33M in sales and ~$292K 
   <img src="assets/h-experience-light.svg" width="100%" alt="Beyond these repositories">
 </picture>
 
-From March 2025 to October 2026 I was a Data Analyst at Crescent IT Solutions, working on an Azure procurement-analytics platform for a US retail client. I wrote the SQL on Azure PostgreSQL, helped shape the fact and dimension models, defined the KPI views, and built Power BI dashboards alongside the BI developers. The client owns that code and data, so none of it lives here.
-<!-- Once the portfolio is live, append: "The anonymised case study is on my [portfolio](https://shaarif-mohammed.github.io)." -->
+From March 2025 to September 2026 I was a Data Analyst at Crescent IT Solutions, working on a Snowflake and Azure procurement-analytics platform for a US retail client. I wrote the SQL on Snowflake, helped shape the fact and dimension models, defined the KPI views, and built Power BI dashboards alongside the BI developers. The client owns that code and data, so none of it lives here. The anonymised case study is on my [portfolio](https://shaarif-mohammed.github.io/work/crescent.html).
 
 <br>
 
