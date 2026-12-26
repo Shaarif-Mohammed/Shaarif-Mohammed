@@ -157,13 +157,21 @@ The Sample Superstore dataset shows a retailer with ~$2.33M in sales and ~$292K 
   <img src="assets/h-certs-light.svg" width="100%" alt="Credentials">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/certifications-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/certifications-light.svg">
-  <img src="assets/certifications-light.svg" width="100%" alt="Credentials. Microsoft: PL-300 Power BI Data Analyst Associate. Amazon Web Services: AWS Certified Cloud Practitioner. IBM and Coursera: Data Analyst Professional Certificate; Data Science Professional Certificate. Anthropic: AI Fluency: Framework and Foundations; AI Capabilities and Limitations; Introduction to Model Context Protocol; Model Context Protocol: Advanced Topics.">
-</picture>
+<p>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/ShaarifAnasMohammed-8760/6E71B0BA325A3404?sharingId=827193EE696E1A7C"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-pl300-dark.svg"><img src="assets/cert-pl300-light.svg" width="48.5%" alt="PL-300: Power BI Data Analyst Associate, Microsoft. Click to verify."></picture></a>
+<a href="https://academy.claude.com/verify/488f7bd645c39e3a8852c21049a9a716"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-ai-fluency-dark.svg"><img src="assets/cert-ai-fluency-light.svg" width="48.5%" alt="AI Fluency: Framework &amp; Foundations, Anthropic. Click to verify."></picture></a>
+<br>
+<a href="https://cp.certmetrics.com/amazon/en/public/verify/credential/5c083291843e4743a3cd24cbafcbde70"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-aws-ccp-dark.svg"><img src="assets/cert-aws-ccp-light.svg" width="48.5%" alt="AWS Certified Cloud Practitioner, Amazon Web Services. Click to verify."></picture></a>
+<a href="https://academy.claude.com/verify/18c9b67396e9d874e2dc6e626a04d426"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-ai-capabilities-dark.svg"><img src="assets/cert-ai-capabilities-light.svg" width="48.5%" alt="AI Capabilities and Limitations, Anthropic. Click to verify."></picture></a>
+<br>
+<a href="https://coursera.org/share/3eb25ee9049863b2a301d5427071c2dd"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-ibm-da-dark.svg"><img src="assets/cert-ibm-da-light.svg" width="48.5%" alt="Data Analyst Professional Certificate, IBM and Coursera. Click to verify."></picture></a>
+<a href="https://academy.claude.com/verify/a3874ed07030a5a5aaeccf637a2ce45b"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-mcp-intro-dark.svg"><img src="assets/cert-mcp-intro-light.svg" width="48.5%" alt="Introduction to Model Context Protocol, Anthropic. Click to verify."></picture></a>
+<br>
+<a href="https://coursera.org/share/0fe9ce2a5ed2255cc73b7e95b32eb7a0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-ibm-ds-dark.svg"><img src="assets/cert-ibm-ds-light.svg" width="48.5%" alt="Data Science Professional Certificate, IBM and Coursera. Click to verify."></picture></a>
+<a href="https://academy.claude.com/verify/2ac4196625760b1ea5fd9cf6b08b12e3"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-mcp-advanced-dark.svg"><img src="assets/cert-mcp-advanced-light.svg" width="48.5%" alt="Model Context Protocol: Advanced Topics, Anthropic. Click to verify."></picture></a>
+</p>
 
-**Verify:** [PL-300 on Microsoft Learn](https://learn.microsoft.com/api/credentials/share/en-us/ShaarifAnasMohammed-8760/6E71B0BA325A3404?sharingId=827193EE696E1A7C) · [AWS Cloud Practitioner on Credly](https://www.credly.com/badges/70bd41ae-7615-404c-bd5e-c060b3bddccc/public_url) · [All my verified badges on Credly](https://www.credly.com/users/shaarif-mohammed)
+[All my verified badges on Credly](https://www.credly.com/users/shaarif-mohammed)
 
 <br>
 
